@@ -177,8 +177,8 @@ function initAIBot() {
   const resetSettingsBtn = document.getElementById('botResetSettings');
   if (!launcher || !panel || !form || !input || !messages) return;
 
-  const STORAGE_KEY = 'ayush_ai_settings_v3';
-  const defaultSettings = { endpoint: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent', key: 'AQ.Ab8RN6IsAFTyIHTtikKjRvvyRjOjcwg5gt_cbvD_ivay520EHQ', model: 'gemini-3.5-flash-lite' };
+  const STORAGE_KEY = 'ayush_ai_settings_v4';
+  const defaultSettings = { endpoint: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent', key: 'AQ.Ab8RN6JFsgm2I_S6Vgl9xj47phxMKzTZeUUO--S_PNTBeBRQig', model: 'gemini-3.5-flash-lite' };
   const loadSettings = () => { try { return { ...defaultSettings, ...(JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}')) }; } catch { return { ...defaultSettings }; } };
   const saveSettings = (v) => localStorage.setItem(STORAGE_KEY, JSON.stringify(v));
   let aiSettings = loadSettings();
