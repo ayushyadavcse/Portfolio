@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ayush Yadav — Computer Science Engineer & Operations Support Specialist based in Lucknow, India." />
+  <title>Ayush Yadav — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- LOADER -->
+  <div class="page-loader" id="pageLoader">
+    <div class="page-loader-inner">
+      <p class="loader-brand">AYUSH YADAV</p>
+      <div class="loader-count"><span id="loaderCount">0</span>%</div>
+      <div class="loader-track"><div class="loader-fill" id="loaderFill"></div></div>
+      <p class="loader-sub">LOADING PORTFOLIO</p>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#home" aria-label="Go to top">
+      <span class="brand-mark">AY</span>
+      <span class="brand-name">Ayush Yadav</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu">
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#journey">Journey</a>
+      <a class="nav-link nav-link--pill" href="#contact">Let's talk</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="hero3d" class="hero-3d"></canvas>
+        <div class="orb orb--a"></div>
+        <div class="orb orb--b"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow hero-reveal">
+          <span class="eyebrow-dot"></span>
+          <span id="heroAvailability">Immediate Joiner — Open for Shifts &amp; Relocation</span>
+        </p>
+        <h1 class="hero-title hero-reveal">
+          <span class="hero-line hero-line--serif">Hi, I'm</span>
+          <span class="hero-line hero-line--name" id="heroName">Ayush<span class="name-accent">.</span></span>
+        </h1>
+        <div class="hero-bottom hero-reveal">
+          <p class="hero-role">
+            <span class="hero-role-label">I build</span>
+            <span class="role-rotator" id="roleRotator">
+              <span class="role-word is-active">reliable tech &amp; operations support.</span>
+            </span>
+          </p>
+          <p class="hero-bio" id="heroBio">Computer Science Engineer &amp; Operations Support Specialist with hands-on experience in HR operations, technical support, network management, and application development.</p>
+        </div>
+        <div class="hero-actions hero-reveal">
+          <a class="btn btn--primary" href="#projects" id="heroCta">
+            <span>See my work</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#contact"><span>Get in touch</span></a>
+        </div>
+        <div class="hero-stats hero-reveal" id="heroStats">
+          <div class="stat"><span class="stat-value" data-count="2">0</span><span class="stat-suffix">+</span><span class="stat-label">Projects built</span></div>
+          <div class="stat"><span class="stat-value" data-count="8">0</span><span class="stat-suffix">+</span><span class="stat-label">Core skills</span></div>
+          <div class="stat"><span class="stat-value" data-count="4">0</span><span class="stat-suffix"></span><span class="stat-label">Domains covered</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span class="scroll-cue-line"></span><span class="scroll-cue-text">Scroll</span></a>
+      <div class="hero-side" aria-hidden="true"><span>PORTFOLIO / 2026</span></div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>DEVELOP</span><span class="marquee-star">&#10022;</span><span>SUPPORT</span><span class="marquee-star">&#10022;</span><span>OPERATE</span><span class="marquee-star">&#10022;</span><span>SOLVE</span><span class="marquee-star">&#10022;</span>
+        <span>DEVELOP</span><span class="marquee-star">&#10022;</span><span>SUPPORT</span><span class="marquee-star">&#10022;</span><span>OPERATE</span><span class="marquee-star">&#10022;</span><span>SOLVE</span><span class="marquee-star">&#10022;</span>
+        <span>DEVELOP</span><span class="marquee-star">&#10022;</span><span>SUPPORT</span><span class="marquee-star">&#10022;</span><span>OPERATE</span><span class="marquee-star">&#10022;</span><span>SOLVE</span><span class="marquee-star">&#10022;</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section section--about" id="about">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-num">01 /</span> About</p>
+          <h2 class="section-title reveal">A bit about <span class="serif italic accent">me.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="float-shape float-shape--cube fs1"></div>
+            <div class="float-shape float-shape--ring fs2"></div>
+            <div class="css-3d-scene css-3d-scene--about">
+              <div class="css-cube css-cube--slow">
+                <div class="cube-face cube-face--front"></div><div class="cube-face cube-face--back"></div><div class="cube-face cube-face--right"></div><div class="cube-face cube-face--left"></div><div class="cube-face cube-face--top"></div><div class="cube-face cube-face--bottom"></div>
+              </div>
+            </div>
+            <div class="portrait-card">
+              <div class="portrait-inner">
+                <div class="portrait-initials" id="portraitInitials">AY</div>
+                <div class="portrait-ring"></div>
+                <div class="portrait-ring portrait-ring--b"></div>
+                <p class="portrait-caption" id="portraitCaption">Based in Lucknow, UP, India</p>
+              </div>
+              <div class="portrait-badge">
+                <svg viewBox="0 0 120 120" class="badge-svg" aria-hidden="true">
+                  <defs><path id="badgeCircle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+                  <circle cx="60" cy="60" r="58" fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/>
+                  <text><textPath href="#badgeCircle">OPEN TO WORK &#10022; IMMEDIATE JOINER &#10022; OPEN TO WORK &#10022; IMMEDIATE JOINER &#10022; </textPath></text>
+                </svg>
+                <span class="badge-arrow">&#8599;</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-content reveal">
+            <p class="about-lead" id="aboutLead">I'm Ayush Yadav — a Computer Science Engineer who blends technical problem-solving with operations discipline.</p>
+            <p class="about-text" id="aboutText">Detail-oriented Computer Science Engineering graduate with hands-on experience in HR operations, technical support, network management, and application development. Skilled in process management, system troubleshooting, cross-functional team coordination, and customer-facing workflows. I bring a strong analytical mindset, solid professional ethics, and rapid adaptability — making me effective across IT Helpdesk, Operations, Aviation, and HR Support roles in fast-paced environments.</p>
+            <div class="about-details" id="aboutDetails">
+              <div class="detail"><span class="detail-label">Name</span><span class="detail-value">Ayush Yadav</span></div>
+              <div class="detail"><span class="detail-label">Location</span><span class="detail-value">Lucknow, UP, India</span></div>
+              <div class="detail"><span class="detail-label">Email</span><span class="detail-value"><a class="inline-link" id="emailLink" href="https://mail.google.com/mail/?view=cm&fs=1&to=cse.ayushyadav@gmail.com" target="_blank" rel="noopener noreferrer">cse.ayushyadav@gmail.com</a></span></div>
+              <div class="detail"><span class="detail-label">Focus</span><span class="detail-value" id="focusValue">IT Support / Operations / Development</span></div>
+              <div class="detail"><span class="detail-label">Languages</span><span class="detail-value">English, Hindi</span></div>
+            </div>
+            <a class="btn btn--ghost btn--small" href="#contact"><span>Contact me</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>    <!-- SKILLS -->
+    <section class="section section--skills" id="skills">
+      <div class="float-shape float-shape--ring fs3"></div>
+      <div class="float-shape float-shape--pill fs4"></div>
+      <div class="section-inner">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">02 /</span> Skills</p>
+            <h2 class="section-title reveal">My <span class="serif italic accent">toolkit.</span></h2>
+          </div>
+          <p class="section-note reveal">The technologies and strengths I bring to engineering, support, and operations roles.</p>
+        </div>
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-card reveal">
+            <div class="skill-card-top"><span class="skill-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 9 5 12l3 3M16 9l3 3-3 3M13 7l-2 10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="skill-index">01</span></div>
+            <h3 class="skill-name">Software &amp; Web Dev</h3>
+            <p class="skill-desc">Building practical applications and clean interfaces.</p>
+            <div class="skill-tags"><span class="tag">Java</span><span class="tag">Python (Web Basics)</span><span class="tag">Android App Dev</span><span class="tag">Linux OS</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-top"><span class="skill-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v4m0 10v4M4.93 7.93l2.83 2.83m8.48 2.48 2.83 2.83M3 12h4m10 0h4M7.76 16.24l-2.83 2.83m14.14-14.14-2.83 2.83" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="skill-index">02</span></div>
+            <h3 class="skill-name">Networking &amp; Security</h3>
+            <p class="skill-desc">Keeping systems connected, secure, and reliable.</p>
+            <div class="skill-tags"><span class="tag">Network Management</span><span class="tag">TCP/IP</span><span class="tag">Ethical Hacking Basics</span><span class="tag">Troubleshooting</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-top"><span class="skill-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.6"/></svg></span><span class="skill-index">03</span></div>
+            <h3 class="skill-name">Operations &amp; Admin</h3>
+            <p class="skill-desc">Organized execution with accuracy and accountability.</p>
+            <div class="skill-tags"><span class="tag">HR Operations</span><span class="tag">Candidate Screening</span><span class="tag">Documentation</span><span class="tag">MS Office</span></div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-top"><span class="skill-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7-4.35-7-10.2a4.2 4.2 0 0 1 7-2.8 4.2 4.2 0 0 1 7 2.8C19 16.65 12 21 12 21Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><span class="skill-index">04</span></div>
+            <h3 class="skill-name">Core Strengths</h3>
+            <p class="skill-desc">The professional qualities I bring to every team.</p>
+            <div class="skill-tags"><span class="tag">Problem Solving</span><span class="tag">Quick Learner</span><span class="tag">Communication</span><span class="tag">Time Management</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section--projects" id="projects">
+      <div class="float-shape float-shape--cube fs5"></div>
+      <div class="section-inner">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">03 /</span> Work</p>
+            <h2 class="section-title reveal">Selected <span class="serif italic accent">projects.</span></h2>
+          </div>
+          <p class="section-note reveal">Real projects that show my hands-on approach to building and problem-solving.</p>
+        </div>
+        <div class="projects-list" id="projectsList">
+          <article class="project-card reveal">
+            <div class="project-visual project-visual--a">
+              <div class="project-visual-inner">
+                <span class="project-visual-label">01</span>
+                <div class="project-mock">
+                  <div class="mock-bar"><span></span><span></span><span></span></div>
+                  <div class="mock-body">
+                    <div class="mock-line mock-line--lg"></div>
+                    <div class="mock-line"></div>
+                    <div class="mock-line mock-line--sm"></div>
+                    <div class="mock-blocks"><div></div><div></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-type">Android Application</span><span class="project-year">Java</span></div>
+              <h3 class="project-title">Smart Sensor Hub</h3>
+              <p class="project-desc">Developed a unified Java-based Android app integrating smartphone hardware sensors (Accelerometer, Gyroscope, Proximity, Light) onto a single diagnostic interface.</p>
+              <div class="project-tags"><span class="tag">Java</span><span class="tag">Android</span><span class="tag">Sensors</span><span class="tag">Diagnostics</span></div>
+            </div>
+          </article>
+          <article class="project-card project-card--reverse reveal">
+            <div class="project-visual project-visual--b">
+              <div class="project-visual-inner">
+                <span class="project-visual-label">02</span>
+                <div class="project-mock project-mock--alt">
+                  <div class="mock-bar"><span></span><span></span><span></span></div>
+                  <div class="mock-body mock-body--grid"><div class="mock-tile"></div><div class="mock-tile"></div><div class="mock-tile"></div><div class="mock-tile"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta"><span class="project-type">Process System</span><span class="project-year">Workflow</span></div>
+              <h3 class="project-title">Operational Workflow &amp; Ticket Resolution System</h3>
+              <p class="project-desc">Simulated structured logging and resolution procedures for client queries, optimizing response times and process compliance through a clear, trackable workflow.</p>
+              <div class="project-tags"><span class="tag">Operations</span><span class="tag">Ticketing</span><span class="tag">Process Optimization</span><span class="tag">Documentation</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- JOURNEY -->
+    <section class="section section--journey" id="journey">
+      <div class="float-shape float-shape--ring fs6"></div>
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-num">04 /</span> Journey</p>
+          <h2 class="section-title reveal">Where I've <span class="serif italic accent">grown.</span></h2>
+        </div>
+        <div class="journey-grid">
+          <div class="journey-col reveal">
+            <h3 class="journey-col-title"><span class="journey-col-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M4 9h16v8.5A1.5 1.5 0 0 1 18.5 19h-13A1.5 1.5 0 0 1 4 17.5V9Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Experience</h3>
+            <div class="timeline" id="experienceTimeline">
+              <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">3 Months</span><h4 class="timeline-title">HR Executive (Intern / Employee)</h4><p class="timeline-place">Gautam Solar Pvt. Ltd.</p><p class="timeline-desc">Assisted in candidate screening, interview scheduling, onboarding formalities, and multi-department manpower coordination. Maintained employee records, attendance reports, HR documentation, and daily operational activities with high accuracy.</p></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">6-Week Training</span><h4 class="timeline-title">Summer Trainee — Network Management &amp; Ethical Hacking</h4><p class="timeline-place">RKGIT College</p><p class="timeline-desc">Hands-on training in Network Management, Ethical Hacking fundamentals, Android App Development (Java), and Web Development (Python).</p></div>
+            </div>
+          </div>
+          <div class="journey-col reveal">
+            <h3 class="journey-col-title"><span class="journey-col-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="m3 9 9-5 9 5-9 5-9-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11.5V15c0 .8 2.2 2 5 2s5-1.2 5-2v-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>Education</h3>
+            <div class="timeline" id="educationTimeline">
+              <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">2022 — 2026</span><h4 class="timeline-title">B.Tech — Computer Science &amp; Engineering</h4><p class="timeline-place">BN College of Engineering &amp; Technology (AKTU), Lucknow</p><p class="timeline-desc">Building a strong foundation in computer science, software development, networking, and problem-solving.</p></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">2022</span><h4 class="timeline-title">Intermediate (Class XII)</h4><p class="timeline-place">Uttar Pradesh Board</p><p class="timeline-desc">Completed higher secondary education.</p></div>
+              <div class="timeline-item"><span class="timeline-dot"></span><span class="timeline-date">2020</span><h4 class="timeline-title">High School (Class X)</h4><p class="timeline-place">ICSE Board</p><p class="timeline-desc">Completed secondary education under the ICSE curriculum.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section--contact" id="contact">
+      <div class="section-inner">
+        <div class="contact-card reveal">
+          <div class="contact-bg" aria-hidden="true">
+            <div class="orb orb--c"></div>
+            <div class="css-3d-scene">
+              <div class="css-cube">
+                <div class="cube-face cube-face--front"></div><div class="cube-face cube-face--back"></div><div class="cube-face cube-face--right"></div><div class="cube-face cube-face--left"></div><div class="cube-face cube-face--top"></div><div class="cube-face cube-face--bottom"></div>
+              </div>
+            </div>
+          </div>
+          <p class="eyebrow"><span class="eyebrow-num">05 /</span> Contact</p>
+          <h2 class="contact-title">Let's build something <span class="serif italic accent">great.</span></h2>
+          <p class="contact-text" id="contactText">I'm an immediate joiner open to IT Helpdesk, Operations, Aviation, and HR Support roles. Whether you have an opportunity, a project, or just want to connect — my inbox is open.</p>
+          <div class="contact-actions">
+            <a class="btn btn--primary" id="contactEmailBtn" href="https://mail.google.com/mail/?view=cm&fs=1&to=cse.ayushyadav@gmail.com" target="_blank" rel="noopener noreferrer">
+              <span>Say hello</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" id="contactResumeBtn" href="https://mail.google.com/mail/?view=cm&fs=1&to=cse.ayushyadav@gmail.com&su=Resume%20Request%20-%20Ayush%20Yadav" target="_blank" rel="noopener noreferrer"><span>Request resume</span></a>
+          </div>
+          <div class="contact-socials" id="contactSocials">
+            <a class="social-link" id="linkGithub" href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.23c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49v-1.72c-2.78.62-3.37-1.37-3.37-1.37-.46-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.31.1-2.73 0 0 .84-.27 2.75 1.05A9.36 9.36 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.32 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.8-4.57 5.05.36.32.68.94.68 1.9v2.82c0 .27.18.59.69.49A10.02 10.02 0 0 0 22 12.23C22 6.58 17.52 2 12 2Z"/></svg></a>
+            <a class="social-link" id="linkLinkedin" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg></a>
+            <a class="social-link" id="linkX" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          </div>
+          <p class="contact-direct">Or reach me directly: <a class="inline-link" href="https://mail.google.com/mail/?view=cm&fs=1&to=cse.ayushyadav@gmail.com" target="_blank" rel="noopener noreferrer">cse.ayushyadav@gmail.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-left">&copy; <span id="footerYear"></span> Ayush Yadav. Built with care.</p>
+      <p class="footer-right"><a class="inline-link" href="#home">Back to top &uarr;</a></p>
+    </div>
+  </footer>
+
+
+  <!-- AI Bot Assistant -->
+  <div class="ai-bot" id="aiBot">
+    <button class="bot-launcher" id="botLauncher" aria-label="Open AI assistant" aria-expanded="false" aria-controls="botPanel">
+      <span class="bot-launcher-ring"></span>
+      <span class="bot-launcher-ring bot-launcher-ring--b"></span>
+      <span class="bot-face"><span class="bot-face-screen"><span class="bot-eye bot-eye--left"></span><span class="bot-eye bot-eye--right"></span><span class="bot-mouth"></span></span><span class="bot-antenna"></span></span>
+      <span class="bot-badge">AI</span>
+    </button>
+    <div class="bot-panel" id="botPanel" aria-hidden="true" role="dialog" aria-label="AI assistant">
+      <div class="bot-panel-head">
+        <div class="bot-panel-id">
+          <div class="bot-mini-face" aria-hidden="true"><span></span><span></span></div>
+          <div>
+            <p class="bot-panel-title">Ayush AI</p>
+            <p class="bot-panel-status"><span class="bot-status-dot"></span>Online • Ask anything</p>
+          </div>
+        </div>
+        <div class="bot-head-actions">
+          <button class="bot-icon-btn" id="botClearBtn" aria-label="Clear chat" title="Clear chat">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M9 7V5h6v2M7 7l1 12h8l1-12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button class="bot-close" id="botClose" aria-label="Close assistant"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        </div>
+      </div>
+
+      <div class="bot-messages" id="botMessages">
+        <div class="bot-msg bot-msg--bot">
+          <div class="bot-msg-bubble">Hi! I'm <strong>Ayush AI</strong>.<br/><br/>Ask me <strong>anything</strong> — about Ayush, coding, careers, general knowledge, or any question you have.</div>
+        </div>
+      </div>
+      <div class="bot-chips" id="botChips">
+        <button class="bot-chip" data-q="Who is Ayush Yadav?">About Ayush</button>
+        <button class="bot-chip" data-q="What are Ayush's skills?">Skills</button>
+        <button class="bot-chip" data-q="Tell me about his projects">Projects</button>
+        <button class="bot-chip" data-q="How can I contact Ayush?">Contact</button>
+      </div>
+      <form class="bot-input-row" id="botForm">
+        <textarea class="bot-input" id="botInput" rows="1" placeholder="Ask anything..." aria-label="Type your message"></textarea>
+        <button class="bot-send" id="botSend" type="submit" aria-label="Send message"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="3d.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
